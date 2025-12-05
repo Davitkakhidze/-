@@ -1,0 +1,2 @@
+#რომელი მონაცემთა ტიპები არსებობს Python-ში?
+#ცვლადი ინახავს გარკვეულ ინფორმაციას. ცვლადის სახელი Python-ში უნდა იწყებოდეს ანბანის ასოთი ან ქვედა ტირით („_“) და შეიძლება შეიცავდეს ანბანის ასოებს, ციფრებს და ქვედა ტირეს. გარდა ამისა, ცვლადის სახელი არ უნდა ემთხვეოდეს Python-ის საკვანძი სიტყვებს. ისინი არც ისე ბევრია და მათი დამახსოვრება მარტივად შეიძლება: and, as, assert, break, class, continue, def, del, elif, else, except, False, finally, for, from, global, if, import, in, is, lambda, None, nonlocal, not, or, pass, raise, return, True, try, while, with, yield.
